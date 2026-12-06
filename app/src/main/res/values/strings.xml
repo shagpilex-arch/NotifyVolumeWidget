@@ -3,7 +3,8 @@
     <string name="app_name">Notif Volume</string>
     <string name="off">Off</string>
     <string name="off_description">Turn notification volume off</string>
-    <string name="minus">-</string>
+    <string name="minus">−</string>
+    <string name="notification_title">Notification volume</string>
     <string name="plus">+</string>
     <string name="decrease_volume">Decrease notification volume</string>
     <string name="increase_volume">Increase notification volume</string>
